@@ -1,0 +1,45 @@
+body { font-family: Arial, sans-serif; margin: 0; background: #f5f5f5; color: #2b2b2b; }
+
+header { background: #dc0a2d; color: white; text-align: center; padding: 40px 20px; border-bottom: 6px solid #2b2b2b; }
+header h1 { margin: 0; font-size: 2.6rem; letter-spacing: 1px; }
+header p { margin: 10px 0 0; font-style: italic; font-size: 1.2rem; }
+
+nav { background: #2b2b2b; text-align: center; padding: 12px 0; }
+nav a { display: inline-block; color: white; padding: 10px 18px; margin: 0 4px; text-decoration: none; font-weight: bold; border-radius: 6px; }
+nav a:hover { background: #dc0a2d; color: white; }
+
+main { max-width: 960px; margin: 30px auto; padding: 0 20px; }
+
+section { background: white; border: 2px solid #dc0a2d; border-radius: 10px; padding: 24px; margin-bottom: 30px; }
+section h2 { color: #dc0a2d; text-align: center; margin-top: 0; }
+
+section.plain { background: transparent; border: none; padding: 0; }
+
+.trophies { background: #2b2b2b; color: white; }
+.trophies h2 { color: white; }
+.trophies ul { list-style: none; padding: 0; margin: 0; }
+.trophies li { background: #dc0a2d; margin: 10px 0; padding: 12px 16px; border-radius: 6px; border-left: 6px solid white; }
+
+.player { background: white; border: 2px solid #2b2b2b; border-radius: 10px; padding: 20px; margin: 20px 0; text-align: center; }
+.player h3 { color: #dc0a2d; margin-top: 0; }
+.player img { width: 220px; height: 220px; object-fit: cover; border-radius: 10px; border: 3px solid #dc0a2d; display: block; margin: 0 auto 14px; }
+.player .pos { font-weight: bold; margin: 0 0 8px; }
+
+.stadium { text-align: center; }
+.stadium img { max-width: 100%; height: auto; border-radius: 10px; border: 3px solid #2b2b2b; margin: 0 auto 16px; display: block; }
+.stadium p { text-align: left; line-height: 1.7; }
+
+table { width: 100%; border-collapse: collapse; border: 2px solid #2b2b2b; background: white; border-radius: 10px; overflow: hidden; }
+th, td { padding: 12px; border: 1px solid #2b2b2b; text-align: left; }
+thead tr { background: #dc0a2d; color: white; }
+tbody tr:nth-child(even) { background: #fafafa; }
+td:first-child { font-weight: bold; }
+
+form label { display: block; font-weight: bold; margin-bottom: 6px; }
+form input, form textarea { width: 100%; padding: 10px 12px; border: 2px solid #2b2b2b; border-radius: 8px; font-size: 1rem; box-sizing: border-box; font-family: inherit; margin-bottom: 14px; }
+form input:focus, form textarea:focus { outline: none; border-color: #dc0a2d; }
+form button { background: #dc0a2d; color: white; padding: 12px 28px; border: none; border-radius: 8px; font-weight: bold; font-size: 1rem; cursor: pointer; }
+form button:hover { background: #2b2b2b; }
+
+footer { background: #2b2b2b; color: white; text-align: center; padding: 26px 20px; border-top: 6px solid #dc0a2d; }
+footer p { margin: 4px 0; }
